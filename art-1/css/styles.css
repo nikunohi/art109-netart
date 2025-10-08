@@ -1,0 +1,81 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /* set default to 10 pixels; */
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+    /* vertical */
+    height: 100vh;
+    /* full screen height */
+}
+
+.image-div {
+    display: inline-block;
+
+}
+
+/* .grid-container {
+    border: 4px solid black;
+    width: 1000px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, .5fr);
+} */
+
+/* .grid-item {
+    border: 2px solid mediumvioletred;
+    padding: 10px;
+} */
+
+.visible{
+    visibility: visible;
+}
+.hidden {
+    visibility: hidden;
+}
+
+#image-1 {
+    position: absolute;
+    top: 250px;
+    right: 20vw;
+
+}
+
+#image-2 {
+    position: absolute;
+    top: 250px;
+    right: 20vw;
+
+}
+
+#image-3 {
+    position: absolute;
+    top: 400px;
+    left: 10vw;
+}
+
+#image-4 {
+    position: absolute;
+    top: 400px;
+    left: 10vw;
+}
+
