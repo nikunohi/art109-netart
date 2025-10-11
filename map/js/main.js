@@ -74,7 +74,7 @@ dropTarget.addEventListener('drop', (e) => {
       background: 'transparent',
       cursor: 'default'
     });
-    window.location.href = 'animal-bonanza';
+    window.location.href = '../../animal-bonanza';
   }
 });
 
