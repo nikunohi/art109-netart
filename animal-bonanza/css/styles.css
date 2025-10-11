@@ -137,7 +137,7 @@ a {
 
 
 .bg-zoo {
-    background: url(/animal-bonanza/images/bg-rs.png) no-repeat;
+    background: url(../../animal-bonanza/images/bg-rs.png) no-repeat;
     background-size: cover;
     display: flex;
     flex-direction: column;
@@ -353,7 +353,7 @@ a {
 
 
 .bg-meadow {
-    background: url(map/images/meadow-bg-1920.jpg) no-repeat;
+    background: url(../images/meadow-bg-1920.jpg) no-repeat;
     background-size: cover;
     display: flex;
     flex-direction: column;
