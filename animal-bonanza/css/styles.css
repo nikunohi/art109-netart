@@ -1,0 +1,468 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /* set default to 10 pixels; */
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: "vdl-logojr", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1 {
+    font-size: 10.7rem;
+}
+
+h2 {
+    font-size: 6.4rem;
+}
+
+h3 {
+    font-size: 2.35rem;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+
+    padding: 10px;
+}
+
+nav h3 {
+    padding: 10px;
+    color: purple;
+    line-height: 2.25rem;
+}
+
+nav h3:hover {
+    font-style: italic;
+}
+
+@media screen and (min-width:780px) and (max-width: 900px) {
+    nav h3 {
+        font-size: 2rem;
+    }
+}
+
+@media screen and (min-width: 640px) and (max-width: 779px) {
+    nav h3 {
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (min-width: 390px) and (max-width: 639px) {
+    nav h3 {
+        font-size: 1.2rem;
+    }
+}
+
+
+@media screen and (max-width: 389px) {
+    nav h3 {
+        font-size: .81rem;
+        line-height: 1.25rem;
+    }
+}
+
+a {
+    text-decoration: none;
+}
+
+
+.zoo-title {
+    position: absolute;
+    padding: 25px 10px;
+    left: 0vw;
+    bottom: 10vh;
+    color: purple;
+}
+
+.zoo-title h1 {
+    line-height: 0;
+}
+
+@media screen and (max-width: 375px) {
+    .zoo-title h1 {
+        font-size: 5.35rem;
+    }
+
+    .zoo-title h2 {
+        font-size: 3.2rem;
+    }
+}
+
+
+
+.flash {
+    animation: colorFlash 2s infinite alternate;
+}
+
+@keyframes colorFlash {
+    0% {
+        color: pink;
+    }
+
+    25% {
+        color: blue;
+    }
+
+    50% {
+        color: lime;
+    }
+
+    75% {
+        color: orange;
+    }
+
+    100% {
+        color: pink;
+    }
+}
+
+
+
+.bg-zoo {
+    background: url(/animal-bonanza/images/bg-rs.png) no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.content-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.input {
+    display: flex;
+    align-items: center;
+
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.image-div {
+    display: inline-block;
+
+}
+
+.images {
+    max-width: 350px;
+}
+
+@media screen and (min-width: 901px) and (max-width: 1207px) {
+    .images {
+        max-width: 300px;
+    }
+}
+
+@media screen and (min-width:780px) and (max-width: 900px) {
+    .images {
+        max-width: 250px;
+    }
+}
+
+@media screen and (min-width: 640px) and (max-width: 779px) {
+    .images {
+        max-width: 200px;
+    }
+}
+
+@media screen and (min-width: 390px) and (max-width: 639px) {
+    .images {
+        max-width: 150px;
+    }
+}
+
+
+@media screen and (max-width: 389px) {
+    .images {
+        max-width: 100px;
+    }
+}
+
+.animal-wrapper {
+    margin: 0 auto;
+    max-width: 150px;
+}
+
+.animal-info {
+    position: relative;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    color: purple;
+    background-color: rgb(255 255 255 / .9);
+    box-sizing: border-box;
+    text-align: left;
+    padding: 25px;
+
+}
+
+@media screen and (min-width: 1208px) {
+    .animal-info h2 {
+        font-size: 5rem;
+    }
+
+    .animal-info h3 {
+        font-size: 2.35rem;
+    }
+}
+
+@media screen and (min-width: 901px) and (max-width: 1207px) {
+    .animal-info h2 {
+        font-size: 4.5rem;
+    }
+
+    .animal-info h3 {
+        font-size: 2.2rem;
+    }
+}
+
+@media screen and (min-width:780px) and (max-width: 900px) {
+    .animal-info h2 {
+        font-size: 4rem;
+    }
+
+    .animal-info h3 {
+        font-size: 2rem;
+    }
+}
+
+@media screen and (min-width: 640px) and (max-width: 779px) {
+    .animal-info h2 {
+        font-size: 4rem;
+    }
+
+    .animal-info h3 {
+        font-size: 2rem;
+    }
+}
+
+@media screen and (min-width: 390px) and (max-width: 639px) {
+    .animal-info h2 {
+        font-size: 3rem;
+    }
+
+    .animal-info h3 {
+        font-size: 1.7rem;
+    }
+}
+
+
+@media screen and (max-width: 389px) {
+    .animal-info h2 {
+        font-size: 2rem;
+    }
+
+    .animal-info h3 {
+        font-size: 1.2rem;
+    }
+}
+
+
+
+/* .grid-container {
+    border: 4px solid black;
+    width: 1000px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, .5fr);
+} */
+
+/* .grid-item {
+    border: 2px solid mediumvioletred;
+    padding: 10px;
+} */
+
+.visible {
+    visibility: visible;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+#image-1 {
+    position: absolute;
+    top: 100px;
+    right: 5vw;
+
+}
+
+#image-2 {
+    position: absolute;
+    top: 100px;
+    right: 5vw;
+
+}
+
+#image-3 {
+    position: absolute;
+    top: 125px;
+    left: 2vw;
+    transform: rotate(90deg);
+}
+
+#image-4 {
+    position: absolute;
+    top: 125px;
+    left: 2vw;
+    transform: rotate(90deg);
+}
+
+#image-5 {
+    position: absolute;
+    top: 0px;
+    right: 25vw;
+}
+
+#image-6 {
+    position: absolute;
+    top: 0px;
+    right: 25vw;
+}
+
+
+
+#image-7 {
+    position: absolute;
+    top: 200px;
+    left: 17vw;
+}
+
+#image-8 {
+    position: absolute;
+    top: 200px;
+    left: 17vw;
+}
+
+
+
+/* FOR MAP */
+
+
+.bg-meadow {
+    background: url(/map/images/meadow-bg-1920.jpg) no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+}
+
+.centered-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.centered-text {
+    font-size: 2vw;
+    max-width: 80%;
+}
+
+.square {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: skyblue;
+    width: 20vw;
+    height: 20vw;
+    border-radius: 20vw;
+    line-height: 300px;
+    animation: bounce 1s 1;
+}
+
+.square h1 {
+    text-align: center;
+    margin: 0;
+}
+
+@keyframes bounce {
+    0% {
+        transform: scale(0%);
+        background-color: blue;
+    }
+
+    80% {
+        transform: scale(120%);
+        background-color: white;
+    }
+
+    100% {
+        transform: scale(100%);
+        background-color: skyblue;
+    }
+}
+
+.square h1 {
+    font-size: 7vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+/* FOR TITLE PAGE */
+
+.gif {
+    display: inline-block;
+    max-width: 250px;
+}
+
+@media screen and (min-width:511px) and (max-width: 780px) {
+    .gif {
+        max-width: 200px;
+    }
+}
+
+@media screen and (max-width: 510px) {
+    .gif {
+        max-width: 180px;
+    }
+}
+
+#gif-1 {
+    position: absolute;
+    top: 50vh;
+    right: 50vw;
+
+}
+
+
+
+#gif-2 {
+    position: absolute;
+    top: 50vh;
+    right: 50vw;
+
+}

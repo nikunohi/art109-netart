@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡¡the petting zoo!!</title>
+    <script>
+        (function (d) {
+            var config = {
+                kitId: 'rvh5ryv',
+                scriptTimeout: 3000,
+                async: true
+            },
+                h = d.documentElement, t = setTimeout(function () { h.className = h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive"; }, config.scriptTimeout), tk = d.createElement("script"), f = false, s = d.getElementsByTagName("script")[0], a; h.className += " wf-loading"; tk.src = 'https://use.typekit.net/' + config.kitId + '.js'; tk.async = true; tk.onload = tk.onreadystatechange = function () { a = this.readyState; if (f || a && a != "complete" && a != "loaded") return; f = true; clearTimeout(t); try { Typekit.load(config) } catch (e) { } }; s.parentNode.insertBefore(tk, s)
+        })(document);
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+    <audio id="bark" src="images/bark.mp3"></audio>
+    <audio id="meow" src="images/meow.mp3"></audio>
+    <audio id="trumpet" src="images/trumpet.mp3"></audio>
+    <audio id="fart" src="images/fart.mp3"></audio>
+
+
+</head>
+
+<body class="bg-zoo">
+  
+    <nav>
+
+        <a href="/index.html">
+            <h3>home</h3>
+        </a>
+
+        <a href="/map">
+            <h3>map</h3>
+        </a>
+
+        <a>
+            <h3 class="flash" id="hp-warning">¡¡headphone warning!!</h3>
+        </a>
+
+    </nav>
+
+
+
+    <div class="content" id="bg">
+
+        <div class="image-div visible" id="image-1">
+            <img class="images" src="images/dog-neutral-640-v2.png" alt="dog in neutral stance">
+        </div>
+        <div class="image-div hidden" id="image-2">
+            <img class="images" src="images/dog-loud-640-v2.png" alt="dog barking">
+        </div>
+
+
+        <div class="image-div visible" id="image-3">
+            <img class="images" src="images/cat-neutral-640-v2.png" alt="cat in neutral stance">
+        </div>
+        <div class="image-div hidden" id="image-4">
+            <img class="images" src="images/cat-loud-640-v2.png" alt="cat meowing">
+        </div>
+
+
+        <div class="image-div visible" id="image-5">
+            <img class="images" src="images/elephant-neutral-640-v2.png" alt="elephant in neutral stance">
+        </div>
+        <div class="image-div hidden" id="image-6">
+            <img class="images" src="images/elephant-loud-640-v2.png" alt="elephant trumpeting">
+        </div>
+
+
+        <div class="image-div visible" id="image-7">
+            <img class="images" src="images/skunk-neutral-640.png" alt="skunk in neutral stance">
+        </div>
+        <div class="image-div hidden" id="image-8">
+            <img class="images" src="images/skunk-loud-640.png" alt="skunk attacking!">
+        </div>
+
+    </div>
+
+
+    <div class="animal-info">
+        <h2 id="animal-title">Don't be shy! Pet the animals!</h2>
+        <h3 id="animal-details">All animal facts courtesy of Simple English Wikipedia!</h3>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -4,33 +4,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>netart0Z3</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <title>¡¡animal bonanza!!</title>
+    <script>
+        (function (d) {
+            var config = {
+                kitId: 'rvh5ryv',
+                scriptTimeout: 3000,
+                async: true
+            },
+                h = d.documentElement, t = setTimeout(function () { h.className = h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive"; }, config.scriptTimeout), tk = d.createElement("script"), f = false, s = d.getElementsByTagName("script")[0], a; h.className += " wf-loading"; tk.src = 'https://use.typekit.net/' + config.kitId + '.js'; tk.async = true; tk.onload = tk.onreadystatechange = function () { a = this.readyState; if (f || a && a != "complete" && a != "loaded") return; f = true; clearTimeout(t); try { Typekit.load(config) } catch (e) { } }; s.parentNode.insertBefore(tk, s)
+        })(document);
+    </script>
+    <link rel="stylesheet" href="/animal-bonanza/css/styles.css">
 
 </head>
 
 <body>
 
 
+    <nav>
+        <a>
+            <h3 class="flash" id="hp-warning">¡¡headphone warning!!</h3>
+        </a>
+
+        <a>
+            <h3>¡¡pet the mouse!!</h3>
+        </a>
+
+    </nav>
 
     <header>
-        <div class="square">
-            <a href="" class="title highlight">Net-Art-0</a>
-            <a href="art-1/" class="rotate-letter highlight2">Z</a>
-            <a href="" class="title">3</a>
+
+        <div class="zoo-title">
+
+            <h2>&nbsp;&nbsp;animal</h2>
+            <h1>bonanza!</h1>
+    </header>
+    <div class="content">
+        <div>
+            <img class="gif visible" id="gif-1" src="/images/rat-standing.gif"></img>
         </div>
-        
-    <div class="button-div">
-        <a href="#" class="button-2"></a>
+        <div>
+            <img class="gif hidden" id="gif-2" src="/images/rat-walking.gif"></img>
+        </div>
+
     </div>
 
-    </header>
-
-
-
-
-    <script src="js/main.js"></script>
-
+    <script src="/js/main.js"></script>
 </body>
 
 </html>
