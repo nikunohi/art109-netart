@@ -12,7 +12,7 @@ gifOne.addEventListener("click", function () {
    
 
    setTimeout(function () {
-    window.location.href = "/map/index.html";
+    window.location.href = "map/index.html";
    }, 3500);
 });
 
