@@ -21,7 +21,6 @@ Object.assign(rat.style, {
   placeItems: 'center',
   fontSize: '36px',
   background: 'white',
-  border: '2px solid #888',
   boxShadow: '0 6px 20px rgba(0, 0, 0, .2)',
   cursor: 'grab',
   userSelect: 'none',
