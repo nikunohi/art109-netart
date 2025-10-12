@@ -54,7 +54,7 @@ imageSeven.addEventListener("mousedown", function () {
     imageEight.style.visibility = "visible";
     document.getElementById("fart").play();
     animalTitle.textContent = `Skunk`
-    animalDetail.textContent = `A skunk is a mammal, usually black with a white stripe on its back and a fluffy tail. Its most special part is that it can shoot out a bad-smelling spray from under its tail; it does this to scare away things that could hurt it.`
+    animalDetail.textContent = `A skunk is a mammal, usually black with a white stripe on its back and a fluffy tail. It can shoot out a bad-smelling spray from under its tail to scare away things that could hurt it.`
 
     // alert ("bark!");
     console.log("hello");
